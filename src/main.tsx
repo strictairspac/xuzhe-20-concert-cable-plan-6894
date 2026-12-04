@@ -8,9 +8,13 @@ import '@fontsource/barlow/600.css'
 import '@fontsource/ibm-plex-mono/600.css'
 import './styles/base.css'
 import './styles/layout.css'
-import './styles/results.css'
+import './styles/hexian.css'
 
 applyTheme()
 createRoot(document.getElementById('app')!).render(
-  <LibraryRoot><BrowserRouter><Shell /></BrowserRouter></LibraryRoot>
+  <LibraryRoot>
+    <BrowserRouter>
+      <Shell />
+    </BrowserRouter>
+  </LibraryRoot>,
 )

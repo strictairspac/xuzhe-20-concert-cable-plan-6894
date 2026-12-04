@@ -1,12 +1,12 @@
 import { useStore } from 'zustand'
 import { createStore } from 'zustand/vanilla'
-import { workspace } from './core/state'
+import { hexian } from './core/controller'
 
-const store = createStore(() => ({ state: workspace.state() }))
-workspace.subscribe(() => store.setState({ state: workspace.state() }))
+const store = createStore(() => ({ state: hexian.getState() }))
+hexian.subscribe(() => store.setState({ state: hexian.getState() }))
 
-export function useWorkspace() {
+export function useHexian() {
   return useStore(store).state
 }
 
-export { workspace }
+export { hexian }
